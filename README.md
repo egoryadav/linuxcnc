@@ -123,3 +123,4 @@ Each machine profile lives in its own folder with an INI and HAL file, and the l
 LinuxCNC is a trademark of the LinuxCNC project. Windows is a trademark of Microsoft Corporation. Configuration file layouts and HAL pin names may differ between LinuxCNC releases, so consult the documentation shipped with your installed version.
 
 <!-- m:2ed6367852 -->
+
